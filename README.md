@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | NyaZygisk SKP | v2.7.2 (508) conv35 / conv34 | `NyaZygiskSKP-v2.7.2-508-conv35-device.zip`（最新）、`...-conv34-device.zip` | Zygisk 基座（LNyaZygisk SKP）：拉起官方 `zygiskd64`/`zygisk-ptrace64`，注入 zygote 与 system_server，附带 `skp_uidguard`（BPF time_in_state 异常 UID 清理）与卡二屏修复（sepolicy + 超时/watchdog） |
 | LSPosed SKP | v2.2.3 (7983) skp.31 | `LSPosed-SKP-v2.2.3-7983-skp.31-device.zip` | LSPosed（BSPosed）SKP：向 `@skzygisk.pro.host.v1` 注册 zygisk shim，提前拉起 `lspd`，修复 SELinux policyload `seqno` |
-| DeviceFaker SKP | v1.7.0-skp1 | `DeviceFakerSKP-v1.7.0-skp1.zip` | 移植自 Seyud/device_faker 1.7.0；`libDeviceFakerSKP.so` + 未修改的上游 zyzkisk `arm64-v8a.so` + WebUI；依赖 NyaZygisk SKP 暴露 Zygisk 模块 |
+| DeviceFaker SKP | v1.7.0-skp1 | `DeviceFakerSKP-v1.7.0-skp1.zip` | 移植自 Seyud/device_faker 1.7.0；`libDeviceFakerSKP.so` + 未修改的上游 zygisk `arm64-v8a.so` + WebUI；依赖 NyaZygisk SKP 暴露 Zygisk 模块 |
 | HMA-OSS UID SKP | v1.5-867ba96d-skp1 | `HMA-OSS-UID-SKP-v1.5-867ba96d-skp1.zip` | 移植自 qiulai22/hma-oss-uid（GPL-3.0-or-later）；wrapper `libhma_uid_skp.so` 把 `zygisk/`、`classes.dex`（真实文件）、`packages/` 暴露给 NyaZygisk 并安装 manager.apk |
 | CustomMyKeymint SKP（omk_skp） | 1.4.6-299-8154d0f-skp.3 | `omk_skp-1.4.6-299-8154d0f-skp.3.zip` | 移植自 ITxiao6666/CustomMyKeymint（上游 qwq233/OhMyKeymint）v1.4.6，含完整 WebUI 与 payload，另加开机自愈 |
 
