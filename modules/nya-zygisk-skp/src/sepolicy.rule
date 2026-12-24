@@ -1,0 +1,46 @@
+allow zygote zygote unix_stream_socket connectto
+allow system_server zygote unix_stream_socket connectto
+allow zygote unlabeled file { read open getattr }
+allow zygote zygote capability sys_chroot
+allow zygote zygote process execmem
+allow zygote tmpfs file { getattr read write map execute }
+allow zygote magisk memfd_file { getattr read write map execute }
+allow zygote su memfd_file { getattr read write map execute }
+allow zygote ksu memfd_file { getattr read write map execute }
+allow zygote nsfs file { getattr open read }
+allow system_server tmpfs file { getattr read write map execute }
+allow system_server magisk memfd_file { getattr read write map execute }
+allow system_server su memfd_file { getattr read write map execute }
+allow system_server ksu memfd_file { getattr read write map execute }
+allow system_server system_server process execmem
+allow system_server system_server_tmpfs file {getattr read write map execute}
+allow system_server system_server memfd_file {getattr read write map execute}
+allow init init unix_dgram_socket sendto
+allow zygote appdomain_tmpfs file { getattr read write map execute }
+allow system_server appdomain_tmpfs file { getattr read write map execute }
+allow shell artd process ptrace
+allow shell installd process ptrace
+allow artd shell fd use
+allow installd shell fd use
+allow artd appdomain_tmpfs file { getattr read write map execute }
+allow installd appdomain_tmpfs file { getattr read write map execute }
+allow artd shell_data_file dir { search read open getattr }
+allow artd shell_data_file file { read open getattr execute map ioctl }
+allow installd shell_data_file dir { search read open getattr }
+allow installd shell_data_file file { read open getattr execute map ioctl }
+allow artd dex2oat process2 nosuid_transition
+allow installd dex2oat process2 nosuid_transition
+allow dex2oat shell fd use
+allow dex2oat artd fd use
+allow dex2oat installd fd use
+allow zygote shell fd use
+allow zygote shell_data_file dir { search read open getattr }
+allow zygote shell_data_file file { read open getattr execute map ioctl }
+allow init zygote process ptrace
+allow shell zygote process ptrace
+allow init system_server process ptrace
+allow shell system_server process ptrace
+allow init artd process ptrace
+allow init installd process ptrace
+allow zygote build_bootimage_prop file { getattr open read map }
+allow zygote vendor_default_prop file { getattr open read map }

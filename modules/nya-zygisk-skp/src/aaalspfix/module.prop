@@ -1,0 +1,6 @@
+id=aaalspfix
+name=LSPosed Serial Cache Fix
+version=1.1
+versionCode=2
+author=SKP
+description=Clear stale serial entry from ServiceManager.sCache in system_server; unload after use

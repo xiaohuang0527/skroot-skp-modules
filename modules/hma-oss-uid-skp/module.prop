@@ -1,0 +1,10 @@
+id=hma_oss_zygisk
+name=HMA-OSS UID
+version=v1.5-867ba96d
+versionCode=1000050
+minSdkVersion=29
+author=frknkrc44 & Moderate-Qi & qiulai22
+updateJson=https://raw.githubusercontent.com/qiulai22/hma-oss-uid/master/update.json
+description=[⏳ 启动中]
+entrypoint=org.frknkrc44.hma_oss.zygote.ZygoteEntry
+attachNativeLibs=false
